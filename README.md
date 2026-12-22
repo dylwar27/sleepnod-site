@@ -1,55 +1,31 @@
-# SLEEP NOD
+# sleep-nod.com
 
-Portfolio site for Dylan Ward / SLEEP NOD — film, video, performance, sound.
+The Sleep Nod site. Three pages: Home, Works, Store.
 
-Writing: [sleepnod.substack.com](https://sleepnod.substack.com)
-Video archive: [vimeo.com/dfw](https://vimeo.com/dfw)
-
-## Stack
-
-Astro 4 · content collections · GitHub Pages · Vimeo oEmbed. No CMS in Phase 1; Keystatic is added in Phase 2.
-
-Live (WIP, `robots.txt` Disallow): https://dylwar27.github.io/sleepnod-site/
-
-## Develop
+- `language.md` holds the words. Edit it, save, and the preview reloads.
+- `works.json` holds the works. `pull-works.py` writes it from the vault pages. Edit the vault, not this file.
+- `static/` holds the design: tokens, buttons, layout, fonts, the wordmark.
+- `images/` holds pictures named in `language.md`.
+- The fonts are DM Mono and PT Sans Narrow, under the SIL Open Font License. The licence texts sit beside the font files in `static/fonts/`.
 
 ```bash
-npm install
-npm run dev        # http://localhost:4321
-npm run build      # dist/
-npm run preview
+python3 live.py
 ```
 
-## Add a Work
+Opens a live preview. It shows blanks in brackets and empty picture slots. The note in the corner lists what is still open and switches to the site as it will publish.
 
-Create `src/content/works/<slug>.md`:
-
-```markdown
----
-title: The Lesser Evils
-year: '2017'
-medium: performance
-role: Director & Producer
-venue: Base Arts Space, Seattle
-tags: [with-cherdonna]
-section: dance-for-stage
-summary: One-line summary for cards and meta.
-featuredImage: /media/works/the-lesser-evils/hero.jpg
-vimeoId: '123456789'
-status: featured
-featuredOrder: 2
----
-
-Body copy in markdown.
+```bash
+python3 build.py --check
 ```
 
-`status` must be `published` or `featured` for the Work to appear. Everything else defaults sensibly.
+Lists the blanks still open and anything that looks wrong.
 
-## Phase roadmap
+```bash
+python3 pull-works.py
+```
 
-- **Phase 1** — hand-write 5–10 featured Works, ship to GitHub Pages with `robots.txt` Disallow.
-- **Phase 2** — add Keystatic for a browser-based editing UI.
-- **Phase 3** — one-shot import from `SleepNod_Catalog_of_Works.xlsx`, then archive the import script.
-- **Phase 4** — Pagefind search, Vimeo metadata refresh, custom domain.
+Pulls the works list from the vault again. The vault is expected at `../sleep-nod`. It also prints notes for the editor, such as a year that differs between a works page and the About timeline, or a line it could not read as a work. If a works page or the About timeline is missing or empty, it stops and leaves `works.json` as it was.
 
-See [CLAUDE.md](CLAUDE.md) for the full agent briefing.
+A push to `main` builds and publishes the site with GitHub Pages, once the repo has Pages on with its Source set to "GitHub Actions". Python 3 only, no packages to install.
+
+This repo is public. Anything typed in `language.md` can be read here, including lines the site holds back. `PLAN.md` has the steps for the first push and for moving the domain.

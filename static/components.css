@@ -1,0 +1,68 @@
+/* Sleep Nod — component styles. Every value comes from tokens.css. */
+
+/* Button: quiet by default; .sn-btn-primary is the one caution fill per view. */
+.sn-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  min-height: 44px;
+  margin: 0;
+  /* letter-spacing leaves a gap after the last letter: take it off the right padding so the label centres */
+  padding: 0 calc(var(--space-3) - 0.14em) 0 var(--space-3);
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--radius-1);
+  background: transparent;
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1.4;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+  outline: 1px solid transparent;
+  outline-offset: 4px;
+}
+.sn-btn:hover { border-color: var(--ink); }
+.sn-btn:active { outline-offset: 2px; }
+.sn-btn:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+
+/* Primary: caution fill. On hover a frame line appears around it. */
+.sn-btn-primary { background: var(--caution); border-color: var(--caution); color: var(--ink-on-light); }
+.sn-btn-primary:hover { border-color: var(--caution); outline-color: var(--caution-ink); }
+.sn-btn-primary:focus-visible { outline-color: var(--ink); }
+
+/* Large: the single call to action at the top of a campaign page. */
+.sn-btn-lg {
+  min-height: 56px;
+  padding: 0 calc(var(--space-4) - 0.14em) 0 var(--space-4);
+  font-size: 14px;
+}
+
+/* Link: a text action inside or under running copy. */
+.sn-btn-link {
+  min-height: 0;
+  padding: var(--space-1) 0;
+  border: 0;
+  border-radius: var(--radius-0);
+  color: var(--caution-ink);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 6px;
+}
+.sn-btn-link:hover { color: var(--ink); }
+
+/* Disabled: no fill colour, no frame. */
+.sn-btn:disabled,
+.sn-btn[aria-disabled="true"] {
+  background: var(--ground-raised);
+  border-color: var(--rule);
+  color: var(--ink-muted);
+  cursor: not-allowed;
+  outline-color: transparent;
+}

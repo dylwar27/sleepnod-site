@@ -1,0 +1,148 @@
+/* Sleep Nod design system: the colours, type and spacing, copied from the design system. */
+:root, [data-theme="dark"] {
+  --ground: #000000; /* The page. Black is home; paper is for print, Substack, email and long reading. */
+  --ground-raised: #141312; /* Caption bands, form fields and cards that must lift off ground. Use rarely; most things sit straight on ground. */
+  --rule: #2e2c29; /* Decorative hairlines between sections. Carries no meaning on its own. */
+  --rule-strong: #77736b; /* Borders that mean something: input and button outlines, frame lines. At least 3:1 on ground and ground-raised in both themes. */
+  --ink: #bcbcbc; /* Body copy, headings and the wordmark on ground and ground-raised. In dark it is the grey of the reel's title card. */
+  --ink-muted: #8a8c8b; /* Captions, credits, dates and labels on ground and ground-raised. */
+  --ink-on-dark: #bcbcbc; /* Text on stage and hill fields, in either theme. */
+  --ink-on-light: #000000; /* Text on caution, dusk, daylight and amber fields, in either theme. */
+  --caution: #e1b53f; /* The one signal colour, as a fill: the main button, a single highlighted block. Once per view. Text on it is ink-on-light. */
+  --caution-ink: #e1b53f; /* Caution as text or a thin line on ground and ground-raised: links, one emphasised word, a date that matters. */
+  --dusk: #bfb4a2; /* Footage field: the sand sky over the hillside. Large blocks and section grounds. Text on it is ink-on-light. */
+  --daylight: #b0b4b5; /* Footage field: the pale stairwell and studio walls. Large blocks, image placeholders. Text on it is ink-on-light. */
+  --amber: #b08f6c; /* Footage field: wood floors and close warm light. Large blocks. Text on it is ink-on-light. */
+  --stage: #292d54; /* Footage field: the violet-blue of stage light. Large blocks and section grounds. Text on it is ink-on-dark. Dim against black by design. */
+  --hill: #121f0e; /* Footage field: the near-black green of the hillside. For paper and print only, since it disappears on black. Text on it is ink-on-dark. */
+}
+[data-theme="paper"] {
+  --ground: #f4f1ea;
+  --ground-raised: #e8e4da;
+  --rule: #d2ccbf;
+  --rule-strong: #857f74;
+  --ink: #1a1815;
+  --ink-muted: #5f5b54;
+  --caution-ink: #7d5a0c;
+}
+:root {
+  --space-1: 8px; /* Between a label and the thing it labels. */
+  --space-2: 16px; /* Inside buttons and fields; between a panel and its caption. */
+  --space-3: 24px; /* The gutter between two panels. */
+  --space-4: 40px; /* Page margin on small screens; between paragraphs and a heading. */
+  --space-5: 64px; /* Between sections. */
+  --space-6: 96px; /* The empty ground around a panel or the wordmark. When in doubt, use this. */
+  --radius-0: 0px; /* Panels, images, blocks, cards. Always square, like a film frame. */
+  --radius-1: 2px; /* Buttons and fields only. */
+  --font-mono: "DM Mono", ui-monospace, Menlo, monospace;
+  --font-wordmark: "PT Sans Narrow", "Arial Narrow", sans-serif;
+  --text-wordmark: 400 40px/1 var(--font-wordmark); /* The name as a mark, in capitals, alone on ground. Only ever spells SLEEP NOD. */
+  --text-wordmark-small: 400 14px/1 var(--font-wordmark); /* The small sign-off under a panel or in a footer, as in the reel. Capitals. */
+  --text-display: 400 56px/1.05 var(--font-mono); /* One per page: the title of a work or a campaign. */
+  --text-title: 400 36px/1.15 var(--font-mono); /* Section and work titles. */
+  --text-heading: 500 24px/1.25 var(--font-mono); /* Headings inside long text. */
+  --text-body: 400 18px/1.55 var(--font-mono); /* All running text. Keep lines to about 65 characters. */
+  --text-quote: italic 400 24px/1.35 var(--font-mono); /* Pulled lines of poetry or a single quotation. Italic. */
+  --text-small: 400 15px/1.5 var(--font-mono); /* Credits and notes in running prose. */
+  --text-label: 500 12px/1.4 var(--font-mono); /* Navigation, categories and button text. Capitals. */
+  --text-meta: 400 13px/1.5 var(--font-mono); /* Dates, durations, formats, venues. Sentence case. */
+}
+.wordmark {
+  font-family: var(--font-wordmark);
+  font-size: 40px;
+  line-height: 1;
+  font-weight: 400;
+  letter-spacing: 0.24em;
+}
+.wordmark-small {
+  font-family: var(--font-wordmark);
+  font-size: 14px;
+  line-height: 1;
+  font-weight: 400;
+  letter-spacing: 0.24em;
+}
+.display {
+  font-family: var(--font-mono);
+  font-size: 56px;
+  line-height: 1.05;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.title {
+  font-family: var(--font-mono);
+  font-size: 36px;
+  line-height: 1.15;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.heading {
+  font-family: var(--font-mono);
+  font-size: 24px;
+  line-height: 1.25;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+.body {
+  font-family: var(--font-mono);
+  font-size: 18px;
+  line-height: 1.55;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.quote {
+  font-family: var(--font-mono);
+  font-size: 24px;
+  line-height: 1.35;
+  font-weight: 400;
+  letter-spacing: 0;
+  font-style: italic;
+}
+.small {
+  font-family: var(--font-mono);
+  font-size: 15px;
+  line-height: 1.5;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.label {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1.4;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+}
+.meta {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  line-height: 1.5;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+@font-face {
+  font-family: "DM Mono";
+  src: url("fonts/DMMono-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "DM Mono";
+  src: url("fonts/DMMono-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "DM Mono";
+  src: url("fonts/DMMono-Italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "PT Sans Narrow";
+  src: url("fonts/PTSansNarrow-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

@@ -19,11 +19,18 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
-      - name: Build with Astro
-        uses: withastro/action@v3
+        uses: actions/checkout@v7
+      - name: Configure Pages
+        id: pages
+        uses: actions/configure-pages@v6
+      - name: Build the site
         env:
-          VIMEO_TOKEN: ${{ secrets.VIMEO_TOKEN }}
+          BASE_URL: ${{ steps.pages.outputs.base_url }}
+        run: python3 build.py --deployed-at "$BASE_URL"
+      - name: Upload the site
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
 
   deploy:
     needs: build
@@ -34,4 +41,4 @@ jobs:
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5

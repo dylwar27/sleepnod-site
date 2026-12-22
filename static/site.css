@@ -1,0 +1,186 @@
+/* Sleep Nod — page layout for sleep-nod.com.
+   Colour, type and spacing come from tokens.css. Buttons come from components.css.
+   These rules are the design's page layouts, written as classes. */
+
+body { margin: 0; background: #000; }
+a { color: inherit; }
+a:not(.sn-btn):hover { color: var(--caution-ink); }
+a:not(.sn-btn):focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+[hidden] { display: none !important; }
+
+.sn-page { background: var(--ground); color: var(--ink); font-family: var(--font-mono); }
+:where(.sn-page) :where(h1, h2, h3, p, figure) { margin: 0; }
+
+.sn-muted { color: var(--ink-muted); }
+.sn-upper { text-transform: uppercase; }
+.sn-measure { max-width: 65ch; }
+.sn-tap { min-height: 44px; }
+
+/* Header */
+.sn-header {
+  max-width: 1184px; margin: 0 auto; box-sizing: border-box;
+  padding: var(--space-2) var(--space-4);
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: var(--space-1) var(--space-4);
+}
+.sn-nav { display: flex; flex-wrap: wrap; gap: 0 var(--space-4); }
+.sn-nav-link { text-transform: uppercase; text-decoration: none; padding: 14px 0; color: var(--ink-muted); }
+.sn-nav-link.is-current { color: var(--ink); }
+
+/* The wordmark on the home page */
+.sn-mark { padding: var(--space-6) var(--space-4); display: flex; justify-content: center; }
+.sn-mark img { display: block; width: 440px; max-width: 80%; height: auto; }
+
+/* Opening lines of a page */
+.sn-hero {
+  max-width: 1184px; margin: 0 auto; box-sizing: border-box;
+  padding: var(--space-5) var(--space-4);
+  display: flex; flex-direction: column; gap: var(--space-3);
+}
+.sn-hero--home { padding: 0 var(--space-4) var(--space-5); }
+.sn-hero--home .display { max-width: 20ch; }
+.sn-hero--end { padding-bottom: var(--space-6); }
+
+/* Pictures */
+.sn-figs {
+  max-width: 1184px; margin: 0 auto; box-sizing: border-box;
+  padding: 0 var(--space-4) var(--space-6);
+  display: flex; flex-wrap: wrap; align-items: flex-start; gap: var(--space-3);
+}
+.sn-figs--single { display: block; padding: var(--space-5) var(--space-4) var(--space-6); }
+.sn-fig--small { margin: var(--space-6) 0 0; flex: 1 1 200px; max-width: 260px; }
+.sn-fig--wide { flex: 999 1 480px; min-width: 0; }
+.sn-slot {
+  width: 100%; overflow: hidden;
+  display: flex; align-items: center; justify-content: center; text-align: center;
+  color: var(--ink-on-light);
+}
+.sn-slot--5x6 { aspect-ratio: 5 / 6; }
+.sn-slot--16x9 { aspect-ratio: 16 / 9; }
+.sn-slot--21x9 { aspect-ratio: 21 / 9; }
+.sn-slot--2x3 { aspect-ratio: 2 / 3; }
+.sn-slot--daylight { background: var(--daylight); }
+.sn-slot--dusk { background: var(--dusk); }
+.sn-slot--amber { background: var(--amber); }
+.sn-slot--stage { background: var(--stage); color: var(--ink-on-dark); }
+.sn-slot img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.sn-slot--contain img { object-fit: contain; }
+.sn-cap { margin-top: var(--space-2); }
+.sn-cap--stack { display: flex; flex-direction: column; align-items: flex-start; }
+
+/* A section with a rule above it */
+.sn-band { border-top: 1px solid var(--rule); }
+.sn-inner { max-width: 1184px; margin: 0 auto; box-sizing: border-box; padding: var(--space-5) var(--space-4); }
+.sn-eyebrow { margin: 0 0 var(--space-1); text-transform: uppercase; color: var(--ink-muted); }
+.sn-section-title { margin: 0 0 var(--space-4); }
+
+/* Now */
+.sn-now-item {
+  border-top: 1px solid var(--rule); padding: var(--space-4) 0;
+  display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-4);
+}
+.sn-now-item:last-child { border-bottom: 1px solid var(--rule); }
+.sn-now-when { flex: 0 0 200px; color: var(--ink-muted); }
+.sn-now-when.is-marked { color: var(--caution-ink); }
+.sn-now-body { flex: 999 1 420px; min-width: 0; display: flex; flex-direction: column; gap: var(--space-2); }
+.sn-now-body--start { align-items: flex-start; }
+.sn-now-body .heading { max-width: 40ch; }
+/* An item with no date. While date and text sit side by side (from 660px wide) its text keeps the date column's
+   indent. Once they stack, the indent drops to nothing. The clamp flips between the two at that width. */
+.sn-now-item--undated .sn-now-body { margin-left: clamp(0px, calc((100% - 659.999px) * 999999), calc(200px + var(--space-4))); }
+
+/* Rows of works */
+.sn-rows { list-style: none; margin: 0; padding: 0; }
+.sn-row {
+  border-top: 1px solid var(--rule); padding: var(--space-2) 0;
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px var(--space-3);
+}
+.sn-row:last-child { border-bottom: 1px solid var(--rule); }
+.sn-row-year { flex: 0 0 72px; color: var(--ink-muted); }
+.sn-row-title { flex: 1 1 260px; }
+.sn-row-text { flex: 2 1 320px; color: var(--ink-muted); }
+.sn-row-kind { flex: 0 0 120px; text-transform: uppercase; color: var(--ink-muted); }
+.sn-more { margin-top: var(--space-4); }
+
+/* The full list on the Works page */
+.sn-list { max-width: 1184px; margin: 0 auto; box-sizing: border-box; padding: 0 var(--space-4) var(--space-6); }
+.sn-chips { display: flex; flex-wrap: wrap; gap: var(--space-1); }
+.sn-chip-on, .sn-chip-on:hover { background: var(--ink); border-color: var(--ink); color: var(--ground); }
+/* High-contrast modes repaint every button alike, so the picked one gets the system's own highlight. */
+@media (forced-colors: active) {
+  .sn-chip-on, .sn-chip-on:hover { forced-color-adjust: none; background: Highlight; border-color: Highlight; color: HighlightText; }
+  .sn-chip-on:focus-visible { outline-color: CanvasText; }
+  /* Here every button's see-through idle outline would be painted in, and would look like a focus ring. */
+  .sn-btn:not(:focus-visible) { outline-style: none; }
+}
+.sn-count { margin: var(--space-3) 0 var(--space-2); color: var(--ink-muted); }
+.sn-rows--all { container-type: inline-size; }
+.sn-rows--all .sn-row { padding: var(--space-1) 0; border-bottom: 0; }
+/* "Show more" moves the keyboard to the first new row. */
+.sn-rows--all .sn-row:focus { outline: none; }
+.sn-rows--all .sn-row:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.sn-rows--all .sn-row-year { flex-basis: 56px; }
+.sn-rows--all .sn-row-title { min-width: 0; }
+.sn-rows--all .sn-row-text { flex: 2 1 300px; min-width: 0; }
+.sn-rows--all .sn-row-kind { flex-basis: 128px; }
+.sn-row-link { flex: 0 0 176px; min-height: 44px; display: flex; align-items: baseline; }
+/* Below 1016px the row no longer fits on one line and the link drops to its own. A work with no link then has nothing to drop. */
+@container (max-width: 1015.98px) {
+  .sn-row-link:empty { display: none; }
+}
+.sn-list-more { border-top: 1px solid var(--rule); padding: var(--space-4) 0; }
+.sn-list-end { border-top: 1px solid var(--rule); padding: var(--space-4) 0; color: var(--ink-muted); }
+.sn-list-end:focus { outline: none; }
+
+/* About */
+.sn-about { display: flex; flex-wrap: wrap; gap: var(--space-3) var(--space-4); }
+.sn-about-head { flex: 0 0 200px; }
+.sn-about-body { flex: 999 1 420px; min-width: 0; display: flex; flex-direction: column; gap: var(--space-3); }
+
+/* Support */
+.sn-support { max-width: 1184px; margin: 0 auto; box-sizing: border-box; padding: var(--space-5) var(--space-4) var(--space-6); }
+.sn-support-box {
+  border: 1px solid var(--rule-strong); padding: var(--space-5) var(--space-4);
+  display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-3);
+}
+.sn-support-box .title { max-width: 24ch; }
+/* The button may run into the box's side padding, as the design has it at 375 wide, but never past the border. */
+.sn-support-box .sn-btn { width: max-content; max-width: calc(100% + var(--space-4)); white-space: normal; text-align: center; }
+/* On a narrower phone it stays inside the padding and its words wrap. */
+@media (max-width: 374.98px) {
+  .sn-support-box .sn-btn { max-width: 100%; padding-top: var(--space-1); padding-bottom: var(--space-1); }
+}
+
+/* Store */
+.sn-books { max-width: 1184px; margin: 0 auto; box-sizing: border-box; padding: 0 var(--space-4); }
+.sn-book {
+  border-top: 1px solid var(--rule); padding: var(--space-5) 0;
+  display: flex; flex-wrap: wrap; align-items: flex-start; gap: var(--space-4);
+}
+.sn-book:last-child { border-bottom: 1px solid var(--rule); }
+.sn-book-cover { flex: 0 1 220px; width: 220px; }
+.sn-book-body { flex: 999 1 420px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-2); }
+.sn-book-buy { margin-top: var(--space-1); }
+.sn-music {
+  max-width: 1184px; margin: 0 auto; box-sizing: border-box;
+  padding: var(--space-5) var(--space-4) var(--space-6);
+  display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-2);
+}
+.sn-music-links { display: flex; flex-wrap: wrap; gap: 0 var(--space-4); }
+
+/* Footer */
+.sn-footer { border-top: 1px solid var(--rule); }
+.sn-footer-links {
+  max-width: 1184px; margin: 0 auto; box-sizing: border-box;
+  padding: var(--space-4) var(--space-4) 0;
+  display: flex; flex-wrap: wrap; gap: 0 var(--space-4);
+}
+.sn-footer-link { text-transform: uppercase; text-decoration: none; padding: 14px 0; }
+.sn-footer-note { max-width: 1184px; margin: 0 auto; box-sizing: border-box; padding: var(--space-2) var(--space-4) 0; }
+.sn-footer-mark { padding: var(--space-6) var(--space-4); text-align: center; text-transform: uppercase; color: var(--ink); }
+
+@media (max-width: 640px) {
+  .display { font-size: 34px; }
+  .title { font-size: 26px; }
+  .body { font-size: 16px; }
+}

@@ -1,12 +1,6 @@
-node_modules/
-dist/
-.astro/
-.cache/
+_site/
+.live/
+.site-*/
+__pycache__/
+*.pyc
 .DS_Store
-.env
-.env.*
-!.env.example
-.vercel/
-
-# Regenerated on every xlsx-import run.
-xlsx-import-report.txt

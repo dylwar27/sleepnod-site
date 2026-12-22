@@ -1,0 +1,572 @@
+{
+  "about": "Pulled from the Sleep Nod vault by pull-works.py. Do not edit by hand; edit the vault and pull again.",
+  "works": [
+    {
+      "title": "Semi-Stone",
+      "year": "2026",
+      "kind": "Writing",
+      "text": "Writer. Poems and photographs about grief and connection while traveling alone, 2017-2026.",
+      "links": [
+        {
+          "type": "amazon",
+          "url": "https://www.amazon.com/dp/B0HPY7LVB6"
+        }
+      ],
+      "page": "Writing"
+    },
+    {
+      "title": "Glass Wing",
+      "year": "2026",
+      "kind": "Writing",
+      "text": "Writer. Poems and a performance piece about rage and post-capitalism, written 2015-2026.",
+      "links": [
+        {
+          "type": "amazon",
+          "url": "https://www.amazon.com/dp/B0HMZ64R5Z"
+        }
+      ],
+      "page": "Writing"
+    },
+    {
+      "title": "Caution Signs",
+      "year": "2026",
+      "kind": "Writing",
+      "text": "Writer. Aphorisms with visual art, 2024-2026. They're meant to be read like the sign on the side of the road.",
+      "links": [
+        {
+          "type": "amazon",
+          "url": "https://www.amazon.com/dp/B0HN25Y3QQ"
+        }
+      ],
+      "page": "Writing"
+    },
+    {
+      "title": "Responsibilities",
+      "year": "2025",
+      "kind": "Music",
+      "text": "Musician / Producer. An album from 2025, released as Sleep Nod. Six tracks. Aaron Sarles on \"Anthem.\"",
+      "links": [
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/album/7llkoKa8HcqWqZKqzeNyqG"
+        }
+      ],
+      "page": "Music and Sound"
+    },
+    {
+      "title": "Desert Mode",
+      "year": "2023",
+      "kind": "Writing",
+      "text": "Writer.",
+      "links": [
+        {
+          "type": "substack",
+          "url": "https://sleepnod.substack.com/p/process-desert-mode-part-one"
+        }
+      ],
+      "page": "Writing"
+    },
+    {
+      "title": "ArtPG",
+      "year": "2022",
+      "kind": "Live",
+      "text": "Choreographer, Performer + Sound Design. A 12-minute solo at GreenSpace in New York. It's a love letter to video games. Underneath is a secret wish to be good and save the world.",
+      "links": [
+        {
+          "type": "vimeo",
+          "url": "https://vimeo.com/697981021"
+        }
+      ],
+      "page": "Live Works"
+    },
+    {
+      "title": "Whyers (Aaron Sarles)",
+      "year": "2022",
+      "kind": "Music",
+      "text": "Musician / Producer. An album with Aaron Sarles, out April 11, 2022.",
+      "links": [
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/album/0cceRPmzecj0Wl85PINjFs"
+        },
+        {
+          "type": "apple",
+          "url": "https://music.apple.com/us/album/whyers/1618853132"
+        },
+        {
+          "type": "tidal",
+          "url": "https://listen.tidal.com/album/332568793"
+        }
+      ],
+      "page": "Music and Sound"
+    },
+    {
+      "title": "Talking to Myself",
+      "year": "2022",
+      "kind": "Music",
+      "text": "Musician / Producer. An EP from 2022, released as Dylan Ward.",
+      "links": [
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/album/4Ox2fUaE3sjX6b1bAd4QTy"
+        },
+        {
+          "type": "apple",
+          "url": "https://music.apple.com/us/album/talking-to-myself-ep/1627394760"
+        }
+      ],
+      "page": "Music and Sound"
+    },
+    {
+      "title": "I Am A Very Sexy And Forlorn Robot Person",
+      "year": "2022",
+      "kind": "Music",
+      "text": "Musician / Producer. A single, released as Sleep Nod.",
+      "links": [
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/album/0aDfNK5tOaVrpSiOYGhmMM"
+        }
+      ],
+      "page": "Music and Sound"
+    },
+    {
+      "title": "Cat Magic",
+      "year": "2022",
+      "kind": "Music",
+      "text": "Musician / Producer. An EP, two songs, released as Sleep Nod.",
+      "links": [
+        {
+          "type": "spotify",
+          "url": "https://open.spotify.com/album/7rG9kfSGOrDmm3mXNMEJXI"
+        }
+      ],
+      "page": "Music and Sound"
+    },
+    {
+      "title": "No Haiku",
+      "year": "2020",
+      "kind": "Film",
+      "text": "Choreographer + Producer. A short dance film comedy made with Anima Productions in New York, about 4 minutes. Two dancers have lost a pet, so they contact the afterlife to get it back. First they have to get over a fight.",
+      "links": [],
+      "page": "Dance for Film"
+    },
+    {
+      "title": "A Sense of Reality",
+      "year": "2019",
+      "kind": "Film",
+      "text": "Maker. A solo film made in a virtual residency with Cabin Fever in 2019. Regards hope in grief.",
+      "links": [
+        {
+          "type": "vimeo",
+          "url": "https://vimeo.com/298234819"
+        }
+      ],
+      "page": "Dance for Film"
+    },
+    {
+      "title": "Battle With the Minion of Sadness",
+      "year": "2018",
+      "kind": "Film",
+      "text": "Director.",
+      "links": [],
+      "page": "About"
+    },
+    {
+      "title": "Material Deviance in Contemporary American Culture (Alice Gosti)",
+      "year": "2018",
+      "kind": "Collaboration",
+      "text": "Director of Photography + Editor. Alice Gosti's piece at On the Boards.",
+      "links": [
+        {
+          "type": "vimeo",
+          "url": "https://vimeo.com/283162811"
+        }
+      ],
+      "page": "Collaborations"
+    },
+    {
+      "title": "Untitled Alley Dancing",
+      "year": "2017",
+      "kind": "Film",
+      "text": "Choreographer + Performer. A short with Shane Donohue. Cinematography by Anthony Hoopes; original music by Christopher Jones.",
+      "links": [
+        {
+          "type": "vimeo",
+          "url": "https://vimeo.com/220242448"
+        }
+      ],
+      "page": "Dance for Film"
+    },
+    {
+      "title": "A Better Way",
+      "year": "2017",
+      "kind": "Film",
+      "text": "Director / AC. A dance film experiment shot at BASE Art Space. A story about trying to do good inside an office for a boss who isn't even there.",
+      "links": [
+        {
+          "type": "vimeo",
+          "url": "https://vimeo.com/238112298"
+        }
+      ],
+      "page": "Dance for Film"
+    },
+    {
+      "title": "Petra",
+      "year": "2017",
+      "kind": "Film",
+      "text": "Director. A short with Petra Zanki, as an homage to Robert Morris's *Johnson Pit #30*, in SeaTac, WA.",
+      "links": [
+        {
+          "type": "vimeo",
+          "url": "https://vimeo.com/218842117"
+        }
+      ],
+      "page": "Dance for Film"
+    },
+    {
+      "title": "Ikea",
+      "year": "2017",
+      "kind": "Film",
+      "text": "Director. Another parking lot dance.",
+      "links": [
+        {
+          "type": "vimeo",
+          "url": "https://vimeo.com/217724840"
+        }
+      ],
+      "page": "Dance for Film"
+    },
+    {
+      "title": "Erin's Marimba",
+      "year": "2017",
+      "kind": "Film",
+      "text": "Director. For Erin Jorgenson.",
+      "links": [
+        {
+          "type": "vimeo",
+          "url": "https://vimeo.com/199243832"
+        }
+      ],
+      "page": "Dance for Film"
+    },
+    {
+      "title": "The Institute of Memory (TIM)e (Lars Jan / Early Morning Opera)",
+      "year": "2017",
+      "kind": "Collaboration",
+      "text": "Director of Photography + Editor. Lars Jan and Early Morning Opera's piece at On the Boards.",
+      "links": [],
+      "page": "Collaborations"
+    },
+    {
+      "title": "A Great Hunger (Jessica Jobaris / General Magic)",
+      "year": "2017",
+      "kind": "Collaboration",
+      "text": "Director of Photography + Editor. A performance film of General Magic's live work, choreographed and directed by Jessica Jobaris.",
+      "links": [
+        {
+          "type": "vimeo",
+          "url": "https://vimeo.com/227174434"
+        }
+      ],
+      "page": "Collaborations"
+    },
+    {
+      "title": "As You Like It (Jeffry Frace)",
+      "year": "2017",
+      "kind": "Collaboration",
+      "text": "Video Director. Shakespeare's As You Like It, directed for the stage by Jeffry Frace.",
+      "links": [],
+      "page": "Collaborations"
+    },
+    {
+      "title": "Identify (Fuzzy Math)",
+      "year": "2017",
+      "kind": "Collaboration",
+      "text": "Director. A story about running from opulence to be with his family. Music video for the band Fuzzy Math.",
+      "links": [
+        {
+          "type": "vimeo",
+          "url": "https://vimeo.com/199385586"
+        }
+      ],
+      "page": "Collaborations"
+    },
+    {
+      "title": "No One Will Ever Love You More Than You Are Capable of Handling (Petra Zanki)",
+      "year": "2017",
+      "kind": "Collaboration",
+      "text": "Performer. A solo conceived and choreographed by Petra Zanki, about the jobs worked while trying to dance. Shown as a work in progress at Out of Nowhere in Seattle (2017) and WOW Café Theatre in New York (2018).",
+      "links": [],
+      "page": "Collaborations",
+      "when": "2017-2018"
+    },
+    {
+      "title": "The Lesser Evils",
+      "year": "2016",
+      "kind": "Live",
+      "text": "Director + Producer. A piece for 8 to 10 performers, about 45 minutes, mostly dance to music with some theater. First made in the inaugural production residency at BASE Art Space in 2016, then shown again in 2017. It's about small habits we live with, namely nicotine and caffeine. They don't fix anything but they help some cope.",
+      "links": [
+        {
+          "type": "vimeo",
+          "url": "https://vimeo.com/202340237"
+        }
+      ],
+      "page": "Live Works",
+      "when": "2016-2017"
+    },
+    {
+      "title": "Chimera",
+      "year": "2016",
+      "kind": "Live",
+      "text": "Choreographer + Sound Design. A trio for Men in Dance in 2016, about 15 minutes. Men looking for each other and finding each other with a lot of love and a lot of avoidance.",
+      "links": [
+        {
+          "type": "vimeo",
+          "url": "https://vimeo.com/189684560"
+        }
+      ],
+      "page": "Live Works"
+    },
+    {
+      "title": "Sophia",
+      "year": "2016",
+      "kind": "Live",
+      "text": "Choreographer + Sound Design. A dance for four women and one musician, made for NW New Works in Seattle. It follows Sophia from the Gnostic story, a spark cut off from the universe and trying to find her way back, through the generations.",
+      "links": [
+        {
+          "type": "vimeo",
+          "url": "https://vimeo.com/174725930"
+        }
+      ],
+      "page": "Live Works"
+    },
+    {
+      "title": "Dogged (Jim Kent)",
+      "year": "2016",
+      "kind": "Live",
+      "text": "Co-choreographer + Performer. A 30-minute duet with Jim Kent, commissioned by Gay City Arts. Made with a partner, about jealousy and admiration.",
+      "links": [],
+      "page": "Live Works"
+    },
+    {
+      "title": "Clear and Sweet (zoe|juniper)",
+      "year": "2016",
+      "kind": "Collaboration",
+      "text": "Director of Photography + Editor. zoe|juniper's stage work at On the Boards.",
+      "links": [
+        {
+          "type": "vimeo",
+          "url": "https://vimeo.com/200286236"
+        }
+      ],
+      "page": "Collaborations"
+    },
+    {
+      "title": "MELODY NELSON",
+      "year": "2015",
+      "kind": "Live",
+      "text": "Producer + Choreographer. A community theater piece at Velocity Dance Center, built on Serge Gainsbourg's 1971 album *Histoire de Melody Nelson*. The music in this album is beautiful, but the story is really troubling. The cast twists the narrative in an attempt to find new life and beauty in the music. It's about how we make new culture out of the pieces of the things we want to move away from.",
+      "links": [
+        {
+          "type": "vimeo",
+          "url": "https://vimeo.com/112599962"
+        }
+      ],
+      "page": "Live Works"
+    },
+    {
+      "title": "WORK (or Magic Thinking)",
+      "year": "2015",
+      "kind": "Live",
+      "text": "Producer + Choreographer. A 60-minute experimental dance at Velocity Dance Center. It's about labor. The dancers build an alphabet and use it to spell out what they want from their lives. With Jim Kent, Alex Pham, Devin McDermott and Dyl. Lighting by Evan Anderson.",
+      "links": [
+        {
+          "type": "vimeo",
+          "url": "https://vimeo.com/157255132"
+        }
+      ],
+      "page": "Live Works"
+    },
+    {
+      "title": "Eat the Heart (Waltzes for People Who Sometimes Do Bad Things)",
+      "year": "2015",
+      "kind": "Live",
+      "text": "Choreographer + Sound Design. It's about patterns; staying with each other when things aren't right, and forgiving, and forgiving again.",
+      "links": [
+        {
+          "type": "vimeo",
+          "url": "https://vimeo.com/1149091504"
+        }
+      ],
+      "page": "Live Works"
+    },
+    {
+      "title": "Hard Hearts",
+      "year": "2015",
+      "kind": "Live",
+      "text": "Choreographer + Sound Design. A quartet for Men in Dance in Seattle, about 15 minutes. It's about flirting, love, and group effort. They roll over each other, help each other up, fall down, bounce off and spin away.",
+      "links": [
+        {
+          "type": "vimeo",
+          "url": "https://vimeo.com/143517257"
+        }
+      ],
+      "page": "Live Works"
+    },
+    {
+      "title": "Gripped",
+      "year": "2015",
+      "kind": "Film",
+      "text": "Director / Editor / Photography. A solo dance film with Jim Kent. Gripped is about getting inspired, in the woods.",
+      "links": [
+        {
+          "type": "vimeo",
+          "url": "https://vimeo.com/145772400"
+        }
+      ],
+      "page": "Dance for Film"
+    },
+    {
+      "title": "Exit",
+      "year": "2015",
+      "kind": "Film",
+      "text": "Co-Director / Edit / Photography. Two people want to be together but have held themselves apart, so they dance together, separately. With Justin Reiter and Alex Pham.",
+      "links": [
+        {
+          "type": "vimeo",
+          "url": "https://vimeo.com/135427778"
+        }
+      ],
+      "page": "Dance for Film"
+    },
+    {
+      "title": "Empty Gifts",
+      "year": "2015",
+      "kind": "Film",
+      "text": "Director + Performer. A piece about trying to get something out of a process you've already tried.",
+      "links": [
+        {
+          "type": "vimeo",
+          "url": "https://vimeo.com/137790331"
+        }
+      ],
+      "page": "Dance for Film"
+    },
+    {
+      "title": "Five",
+      "year": "2015",
+      "kind": "Film",
+      "text": "Director/Performer. Five people dancing similar, but different, choreography.",
+      "links": [
+        {
+          "type": "vimeo",
+          "url": "https://vimeo.com/141649539"
+        }
+      ],
+      "page": "Dance for Film"
+    },
+    {
+      "title": "A Gift For Lindsey",
+      "year": "2015",
+      "kind": "Film",
+      "text": "Director. A short work featuring Patrick Kilbane.",
+      "links": [
+        {
+          "type": "vimeo",
+          "url": "https://vimeo.com/131849532"
+        }
+      ],
+      "page": "Dance for Film"
+    },
+    {
+      "title": "A Rehearsal for 13 Problems (Dayna Hanson)",
+      "year": "2015",
+      "kind": "Collaboration",
+      "text": "Video Director. Rehearsal capture for Dayna Hanson.",
+      "links": [
+        {
+          "type": "vimeo",
+          "url": "https://vimeo.com/1149096106"
+        }
+      ],
+      "page": "Collaborations"
+    },
+    {
+      "title": "It's a Boy! (Joshua Peugh / Dark Circles Contemporary Dance)",
+      "year": "2015",
+      "kind": "Collaboration",
+      "text": "Video Director + Editor. A dance film made with Dark Circles Contemporary Dance and choreographer Joshua Peugh.",
+      "links": [
+        {
+          "type": "vimeo",
+          "url": "https://vimeo.com/139273989"
+        }
+      ],
+      "page": "Collaborations"
+    },
+    {
+      "title": "Giant Robot",
+      "year": "2014",
+      "kind": "Live",
+      "text": "Maker. A staged piece at 12 Minutes Max, Washington Hall, Seattle. Something hard comes up and the answer is the inspiration to become a team; in fact, into a giant robot.",
+      "links": [
+        {
+          "type": "vimeo",
+          "url": "https://vimeo.com/1149096178"
+        }
+      ],
+      "page": "Live Works"
+    },
+    {
+      "title": "Cold Light Day (Dayna Hanson)",
+      "year": "2014",
+      "kind": "Collaboration",
+      "text": "Sound Designer + Performer. A short dance film by Dayna Hanson, shot on the Washington coast.",
+      "links": [
+        {
+          "type": "vimeo",
+          "url": "https://vimeo.com/138280044"
+        }
+      ],
+      "page": "Collaborations"
+    },
+    {
+      "title": "Worth My Salt (Cherdonna)",
+      "year": "2014",
+      "kind": "Collaboration",
+      "text": "Sound Designer + Arranger. Sound design and arrangement for Cherdonna's Worth My Salt in Seattle.",
+      "links": [],
+      "page": "Collaborations"
+    },
+    {
+      "title": "Harp Song for a Radical (Jeffry Frace)",
+      "year": "2011",
+      "kind": "Collaboration",
+      "text": "Performer + Editor. A stage piece directed by Jeffry Frace.",
+      "links": [],
+      "page": "Collaborations"
+    },
+    {
+      "title": "Dark Circles Contemporary Dance (NYC)",
+      "year": "",
+      "kind": "Collaboration",
+      "text": "Video Director. A promo for Dark Circles Contemporary Dance in New York.",
+      "links": [],
+      "page": "Collaborations"
+    },
+    {
+      "title": "brtny (Kim Lusk)",
+      "year": "",
+      "kind": "Collaboration",
+      "text": "Director of Photography. Made for Kim Lusk.",
+      "links": [
+        {
+          "type": "vimeo",
+          "url": "https://vimeo.com/1149082502"
+        }
+      ],
+      "page": "Collaborations"
+    }
+  ]
+}
